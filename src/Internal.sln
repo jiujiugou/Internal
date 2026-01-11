@@ -1,0 +1,70 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35506.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8951CEF3-9FC1-42C9-831D-5FDA39E059A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "User", "User\User.csproj", "{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Memory", "Memory\Memory.csproj", "{57BEE732-0359-4BBC-861E-AF9D5CC4D627}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Disk.Native", "Disk.Native", "{B29F2937-EBFC-442A-A205-54C3A7DDDAEB}"
+	ProjectSection(SolutionItems) = preProject
+		CMakLists.txt = CMakLists.txt
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "include", "include", "{17325D20-5E38-4FE2-9351-13A48C2E94D5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5E5C8162-F662-4786-BE63-28C1638BA544}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0E2BC3D3-C15F-4D14-9CDC-4C0DBFFB7A77}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Debug|x64.Build.0 = Debug|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Debug|x86.Build.0 = Debug|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Release|x64.ActiveCfg = Release|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Release|x64.Build.0 = Release|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Release|x86.ActiveCfg = Release|Any CPU
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F}.Release|x86.Build.0 = Release|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Debug|x64.Build.0 = Debug|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Debug|x86.Build.0 = Debug|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Release|x64.ActiveCfg = Release|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Release|x64.Build.0 = Release|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Release|x86.ActiveCfg = Release|Any CPU
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F8F771D6-85D8-4CB2-B4A3-9B247B768F9F} = {8951CEF3-9FC1-42C9-831D-5FDA39E059A8}
+		{57BEE732-0359-4BBC-861E-AF9D5CC4D627} = {8951CEF3-9FC1-42C9-831D-5FDA39E059A8}
+		{B29F2937-EBFC-442A-A205-54C3A7DDDAEB} = {8951CEF3-9FC1-42C9-831D-5FDA39E059A8}
+		{17325D20-5E38-4FE2-9351-13A48C2E94D5} = {B29F2937-EBFC-442A-A205-54C3A7DDDAEB}
+		{5E5C8162-F662-4786-BE63-28C1638BA544} = {B29F2937-EBFC-442A-A205-54C3A7DDDAEB}
+		{0E2BC3D3-C15F-4D14-9CDC-4C0DBFFB7A77} = {B29F2937-EBFC-442A-A205-54C3A7DDDAEB}
+	EndGlobalSection
+EndGlobal
